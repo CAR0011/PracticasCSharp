@@ -163,3 +163,13 @@ foreach (decimal cobro in cobros)
     Console.WriteLine($"cobros realizados {cobro}");
 }
 Console.WriteLine($"Total de cobro realizado {total}");
+
+
+
+//////////////////////////////////////////////////////////////////////
+
+//cambiar valores de double a entero
+
+double gravedad = 9.81;
+int entero = Convert.ToInt32(gravedad);
+Console.WriteLine(entero);
