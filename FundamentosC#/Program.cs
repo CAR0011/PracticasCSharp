@@ -180,4 +180,15 @@ Console.WriteLine(n2);
 
 Console.Write("Ingrese su nombre: ");
 string NombreUsuario = Console.ReadLine();
-Console.WriteLine("Hola tu nombre es:" + NombreUsuario);
+
+Console.WriteLine("Ingrese calificacion #1: ");
+string not1 = Console.ReadLine();
+Console.WriteLine("Ingrese calificacion #2: ");
+string not2 = Console.ReadLine();
+Console.WriteLine("Ingrese calificacion #3: ");
+string not3 = Console.ReadLine();
+Console.WriteLine("Ingrese calificacion #4: ");
+string not4 = Console.ReadLine();
+
+double prom = (Convert.ToDouble(not1) + Convert.ToDouble(not2) + Convert.ToDouble(not3) + Convert.ToDouble(not4)) / 4;
+Console.WriteLine($"Hola {NombreUsuario} El promedio de las calificaciones es: {prom}");
