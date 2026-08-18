@@ -178,17 +178,42 @@ Console.WriteLine(n2);
 
 /////////////////////////////////////////////////////////////////////////
 
-Console.Write("Ingrese su nombre: ");
-string NombreUsuario = Console.ReadLine();
+/*Console.WriteLine("Ingrese su nombre: ");
+string nombreUsuario = Console.ReadLine();
 
-Console.WriteLine("Ingrese calificacion #1: ");
-string not1 = Console.ReadLine();
-Console.WriteLine("Ingrese calificacion #2: ");
-string not2 = Console.ReadLine();
-Console.WriteLine("Ingrese calificacion #3: ");
-string not3 = Console.ReadLine();
-Console.WriteLine("Ingrese calificacion #4: ");
-string not4 = Console.ReadLine();
+Console.WriteLine("Ingrese Nota 1:");
+double not1 = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Ingrese Nota 2:");
+double not2 = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Ingrese Nota 3:");
+double not3 = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Ingrese Nota 4:");
+double not4 = Convert.ToDouble(Console.ReadLine());
 
-double prom = (Convert.ToDouble(not1) + Convert.ToDouble(not2) + Convert.ToDouble(not3) + Convert.ToDouble(not4)) / 4;
-Console.WriteLine($"Hola {NombreUsuario} El promedio de las calificaciones es: {prom}");
+Console.WriteLine($"El promedio de {nombreUsuario} es: {(not1 + not2 + not3 + not4) / 4}");*/
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////
+ int intentos =0;
+string usuario = "Cesar";
+string contra = "1234";
+
+while(intentos < 3)
+{
+    Console.WriteLine("Ingrese su usuario");
+        string usuarioingresado = Console.ReadLine();
+    Console.WriteLine("Ingrese su contrasena");
+    string contrasenaingresada = Console.ReadLine();
+
+    if (contrasenaingresada == contra && usuarioingresado == usuario)
+    {
+        Console.WriteLine("Bienvenido al sistema");
+       
+    }
+    else{
+        intentos++;
+        Console.WriteLine($"Usuario o contrasena incorrecta, sus intentos restantes son {3-intentos}");
+    } 
+
+}
+Console.WriteLine("ya no tiene mas intentos");
