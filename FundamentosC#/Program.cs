@@ -208,12 +208,11 @@ while(intentos < 3)
     if (contrasenaingresada == contra && usuarioingresado == usuario)
     {
         Console.WriteLine("Bienvenido al sistema");
-       
     }
     else{
         intentos++;
         Console.WriteLine($"Usuario o contrasena incorrecta, sus intentos restantes son {3-intentos}");
     } 
-
 }
 Console.WriteLine("ya no tiene mas intentos");
+
