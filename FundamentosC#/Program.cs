@@ -256,9 +256,37 @@ Console.WriteLine($"La hipotenusa es: {hipotenusa}");*/
 
 string fullnombre = "Cesar Antonio";
 string number = "504 8840-8318";
-number = number.Replace((" ", "-") ("-", " "));
+number = number.Replace(" ", "-").Replace("-"," ");
 fullnombre = fullnombre.ToUpper();
 //fullnombre = fullnombre.ToLower();
 
 Console.WriteLine(fullnombre);
 Console.WriteLine(number);
+
+//////////////////////////////////////////////////////////////////////////////
+
+/*Console.WriteLine("Ingrese el dia");
+string dia = Console.ReadLine();
+
+switch (dia)
+{
+    case "Lunes":
+        Console.WriteLine("Hoy es lunes");
+        break;
+        case "Martes":
+        Console.WriteLine("Hoy es martes");
+        break;
+}
+*/
+////////////////////////////////////////////////////////////////////
+
+//arreglos
+string[] colores = {"Rojo", "azul", "verde"};
+
+for (int i = 0; i < colores.Length; i++)
+{
+    Console.WriteLine(colores[i]);
+}
+
+
+
