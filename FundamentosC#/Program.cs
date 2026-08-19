@@ -194,7 +194,7 @@ Console.WriteLine($"El promedio de {nombreUsuario} es: {(not1 + not2 + not3 + no
 
 
 //////////////////////////////////////////////////////////////////////////////////////////////
- int intentos =0;
+ /*int intentos =0;
 string usuario = "Cesar";
 string contra = "1234";
 
@@ -214,5 +214,25 @@ while(intentos < 3)
         Console.WriteLine($"Usuario o contrasena incorrecta, sus intentos restantes son {3-intentos}");
     } 
 }
-Console.WriteLine("ya no tiene mas intentos");
+Console.WriteLine("ya no tiene mas intentos");*/
 
+///////////////////////////////////////////////////////////////////////////////
+
+/*double a = 5;
+double b = Math.Sqrt(a);
+
+Console.WriteLine("La potencia del numero es " + b);*/
+
+//////////////////////////////////////////////////////////////////////////////////
+Random aleatorio = new Random();
+int numeroAleatorio = aleatorio.Next(1, 101);
+int ganador = 20;
+
+if (numeroAleatorio == ganador)
+{
+    Console.WriteLine($"Felicidades, el numero aleatorio es {numeroAleatorio} y es igual al numero ganador {ganador}");
+}
+else
+{
+    Console.WriteLine("PERDISTE EL NUMERO QUE SALIO ES " + numeroAleatorio);
+}
