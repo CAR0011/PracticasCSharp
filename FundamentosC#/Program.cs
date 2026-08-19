@@ -236,3 +236,29 @@ else
 {
     Console.WriteLine("PERDISTE EL NUMERO QUE SALIO ES " + numeroAleatorio);
 }
+
+
+//////////////////////////////////////////////////////////////////////////////////
+//calculemos la hipotenusa//
+
+    /*Console.WriteLine("Ingrese el cateto a: ");
+double catetoA = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("Ingrese el cateto b: ");
+double catetoB = Convert.ToDouble(Console.ReadLine());
+
+double hipotenusa = 0;
+
+hipotenusa = Math.Sqrt(Math.Pow(catetoA, 2) + Math.Pow(catetoB, 2));
+
+Console.WriteLine($"La hipotenusa es: {hipotenusa}");*/
+
+/////////////////////////////////////////////////////////////////////////////
+
+string fullnombre = "Cesar Antonio";
+string number = "504 8840-8318";
+number = number.Replace((" ", "-") ("-", " "));
+fullnombre = fullnombre.ToUpper();
+//fullnombre = fullnombre.ToLower();
+
+Console.WriteLine(fullnombre);
+Console.WriteLine(number);
