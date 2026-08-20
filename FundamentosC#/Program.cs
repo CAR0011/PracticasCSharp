@@ -300,8 +300,6 @@ foreach (string s in colores)
 
 //metodos en c# para reautilizarlo.
 
-
-
 static void saludar(string nombre)
 {
     Console.WriteLine($"Hola perrito {nombre}" );
@@ -310,7 +308,7 @@ static void saludar(string nombre)
 Console.WriteLine("ingresa tu nombre: ");
 string entrada = Console.ReadLine();
 
-if(entrada == " ")
+if(entrada == "")
 {
     Console.WriteLine("Inresa tu nombre pendejo");
 }
@@ -318,3 +316,17 @@ else
 {
     saludar(entrada);
 }
+////////////////////////////////////////////////////]
+
+Console.WriteLine("Ingrese numero 1: ");
+double x = Convert.ToDouble(Console.ReadLine());
+
+Console.WriteLine("Ingrese numero 2: ");
+double y = Convert.ToDouble(Console.ReadLine());
+
+Console.WriteLine("El resultado es:"+ multiplicar(x,y));
+static double multiplicar(double x, double y)
+{
+    return x*y;
+}
+
