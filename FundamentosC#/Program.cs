@@ -288,5 +288,33 @@ for (int i = 0; i < colores.Length; i++)
     Console.WriteLine(colores[i]);
 }
 
+//////////////////////////////////////////////////////////////////////
+///
+foreach (string s in colores)
+{
+    Console.WriteLine(s);
+    
+}
+
+////////////////////////////////////////////////////////////////////////
+
+//metodos en c# para reautilizarlo.
 
 
+
+static void saludar(string nombre)
+{
+    Console.WriteLine($"Hola perrito {nombre}" );
+}
+
+Console.WriteLine("ingresa tu nombre: ");
+string entrada = Console.ReadLine();
+
+if(entrada == " ")
+{
+    Console.WriteLine("Inresa tu nombre pendejo");
+}
+else
+{
+    saludar(entrada);
+}
